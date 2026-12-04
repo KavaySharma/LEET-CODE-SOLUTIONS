@@ -60,6 +60,7 @@ Here are the Leet code solutions of my completed code problems
 | [0088-merge-sorted-array](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/0349-intersection-of-two-arrays) |
@@ -155,6 +156,7 @@ Here are the Leet code solutions of my completed code problems
 | [0075-sort-colors](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/0349-intersection-of-two-arrays) |
@@ -182,6 +184,7 @@ Here are the Leet code solutions of my completed code problems
 | [0141-linked-list-cycle](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/0349-intersection-of-two-arrays) |
