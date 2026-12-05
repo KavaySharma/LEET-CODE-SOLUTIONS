@@ -32,6 +32,7 @@ Here are the Leet code solutions of my completed code problems
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/3658-gcd-of-odd-and-even-sums) |
+| [3726-remove-zeros-in-decimal-representation](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/3726-remove-zeros-in-decimal-representation) |
 | [3783-mirror-distance-of-an-integer](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/3783-mirror-distance-of-an-integer) |
 ## Recursion
 |  |
@@ -149,6 +150,7 @@ Here are the Leet code solutions of my completed code problems
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/2500-delete-greatest-value-in-each-row) |
 | [3701-compute-alternating-sum](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/3701-compute-alternating-sum) |
+| [3726-remove-zeros-in-decimal-representation](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/3726-remove-zeros-in-decimal-representation) |
 | [3925-concatenate-array-with-reverse](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/3925-concatenate-array-with-reverse) |
 ## Sorting
 |  |
