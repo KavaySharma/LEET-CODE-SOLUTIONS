@@ -34,6 +34,7 @@ Here are the Leet code solutions of my completed code problems
 | [3658-gcd-of-odd-and-even-sums](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/3726-remove-zeros-in-decimal-representation) |
 | [3783-mirror-distance-of-an-integer](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/3783-mirror-distance-of-an-integer) |
+| [3945-digit-frequency-score](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/3945-digit-frequency-score) |
 ## Recursion
 |  |
 | ------- |
@@ -197,6 +198,7 @@ Here are the Leet code solutions of my completed code problems
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/1512-number-of-good-pairs) |
 | [3162-find-the-number-of-good-pairs-i](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/3162-find-the-number-of-good-pairs-i) |
+| [3945-digit-frequency-score](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/3945-digit-frequency-score) |
 ## Divide and Conquer
 |  |
 | ------- |
