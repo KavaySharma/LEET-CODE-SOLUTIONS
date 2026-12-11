@@ -145,11 +145,13 @@ Here are the Leet code solutions of my completed code problems
 | [1773-count-items-matching-a-rule](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/1773-count-items-matching-a-rule) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [3110-score-of-a-string](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/3110-score-of-a-string) |
+| [3498-reverse-degree-of-a-string](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/3498-reverse-degree-of-a-string) |
 ## Simulation
 |  |
 | ------- |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/2500-delete-greatest-value-in-each-row) |
+| [3498-reverse-degree-of-a-string](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/3498-reverse-degree-of-a-string) |
 | [3701-compute-alternating-sum](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/3701-compute-alternating-sum) |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/3726-remove-zeros-in-decimal-representation) |
 | [3925-concatenate-array-with-reverse](https://github.com/KavaySharma/LEET-CODE-SOLUTIONS/tree/master/3925-concatenate-array-with-reverse) |
